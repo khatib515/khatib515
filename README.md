@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Mohamed 👋
+🎓 Computer Science Graduate | 📊 Junior Data Scientist
 
-<!--
-**khatib515/khatib515** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I do
+- Data Analysis & Cleaning (Python, Pandas)
+- SQL Analysis (Joins, Aggregations)
+- Data Visualization (Matplotlib, Seaborn)
+- Basic Machine Learning (Regression / Classification)
 
-Here are some ideas to get you started:
+## Tech Stack
+- Python: Pandas, NumPy
+- Databases: SQL, MongoDB
+- Tools: Jupyter Notebook, Git/GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects (coming soon)
+- Sales Data Analysis (EDA)
+- Customer Analysis using SQL
+- House Price Prediction
+
+## Contact
+- Email: elhossinym90@gmail.com
+- LinkedIn: www.linkedin.com/in/mohamed-elhossiny-111b70331
+
+
